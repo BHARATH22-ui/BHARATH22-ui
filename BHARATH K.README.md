@@ -120,7 +120,7 @@ bharathk2262007@gmail.com
 
 GitHub
 
-github.com/https://github.com/BHARATH22-ui
+github.com/https://github.com/BHARATH K.
 
 Location
 
